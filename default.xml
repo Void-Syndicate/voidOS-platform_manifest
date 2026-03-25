@@ -2,6 +2,7 @@
 <manifest>
   <remote name="grapheneos" fetch="https://github.com/GrapheneOS/" revision="refs/heads/16-qpr2"/>
   <remote name="grapheneos-gitlab" fetch="https://gitlab.com/grapheneos/" revision="refs/heads/16-qpr2"/>
+  <remote name="voidOS" fetch="https://github.com/Void-Syndicate/" revision="refs/heads/voidOS-dev"/>
   <remote name="aosp" fetch="https://android.googlesource.com" review="https://android-review.googlesource.com/"/>
   <default revision="refs/tags/android-16.0.0_r4" remote="aosp" sync-j="4"/>
   <superproject name="platform/superproject" remote="aosp" revision="android-16.0.0_r4"/>
@@ -11,7 +12,7 @@
   <project path="bootable/deprecated-ota" name="platform/bootable/deprecated-ota" groups="pdk-cw"/>
   <project path="bootable/libbootloader" name="platform/bootable/libbootloader" groups="vts,pdk"/>
   <project path="bootable/recovery" name="platform_bootable_recovery" groups="pdk" remote="grapheneos" aosp-name="platform/bootable/recovery"/>
-  <project path="branding" name="branding" remote="grapheneos"/>
+  <project path="branding" name="voidOS-branding" remote="voidOS"/>
   <project path="build/blueprint" name="platform/build/blueprint" groups="pdk,tradefed"/>
   <project path="build/make" name="platform_build" groups="pdk,sysui-studio" remote="grapheneos" aosp-name="platform/build">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk"/>
@@ -88,7 +89,7 @@
   <project path="external/apache-velocity-engine" name="platform/external/apache-velocity-engine" groups="pdk"/>
   <project path="external/apache-xml" name="platform/external/apache-xml" groups="pdk"/>
   <project path="external/AppCompatConfig" name="platform_external_AppCompatConfig" groups="pdk-fs" remote="grapheneos" clone-depth="1"/>
-  <project path="external/AppStore" name="platform_external_AppStore" remote="grapheneos" clone-depth="1"/>
+  <project path="external/AppStore" name="voidOS-AppStore" remote="voidOS" clone-depth="1"/>
   <project path="external/arm-neon-tests" name="platform/external/arm-neon-tests" groups="vendor"/>
   <project path="external/arm-optimized-routines" name="platform/external/arm-optimized-routines" groups="pdk"/>
   <project path="external/arm-trusted-firmware" name="platform/external/arm-trusted-firmware" groups="pdk"/>
@@ -245,7 +246,7 @@
   <project path="external/igt-gpu-tools" name="platform/external/igt-gpu-tools" groups="pdk"/>
   <project path="external/image_io" name="platform/external/image_io" groups="pdk"/>
   <project path="external/ims" name="platform/external/ims" groups="pdk"/>
-  <project path="external/Info" name="platform_external_Info" groups="pdk-fs" remote="grapheneos" clone-depth="1"/>
+  <project path="external/Info" name="voidOS-Info" groups="pdk-fs" remote="voidOS" clone-depth="1"/>
   <project path="external/intel-pmt-metadata" name="platform/external/intel-pmt-metadata" groups="pdk"/>
   <project path="external/iperf3" name="platform/external/iperf3" groups="pdk"/>
   <project path="external/iproute2" name="platform/external/iproute2" groups="pdk"/>
@@ -772,7 +773,7 @@
   <project path="packages/apps/TvSettings" name="platform/packages/apps/TvSettings" groups="pdk-fs,pdk-cw-tvc"/>
   <project path="packages/apps/TvSystemUI" name="platform/packages/apps/TvSystemUI" groups="pdk-fs"/>
   <project path="packages/apps/UniversalMediaPlayer" name="platform/packages/apps/UniversalMediaPlayer"/>
-  <project path="packages/apps/Updater" name="platform_packages_apps_Updater" remote="grapheneos"/>
+  <project path="packages/apps/Updater" name="voidOS-platform_packages_apps_Updater" remote="voidOS"/>
   <project path="packages/apps/WallpaperPicker2" name="platform_packages_apps_WallpaperPicker2" groups="pdk-fs,sysui-studio" remote="grapheneos" aosp-name="platform/packages/apps/WallpaperPicker2"/>
   <project path="packages/inputmethods/LatinIME" name="platform_packages_inputmethods_LatinIME" groups="pdk-fs" remote="grapheneos" aosp-name="platform/packages/inputmethods/LatinIME"/>
   <project path="packages/inputmethods/LeanbackIME" name="platform/packages/inputmethods/LeanbackIME" groups="pdk-fs"/>
